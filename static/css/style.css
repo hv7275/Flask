@@ -7,3 +7,13 @@
 .container p {
     font-size: 38px;
 }
+
+h1{
+    background-color: pink;
+    color: black;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    width: 450px;
+    margin-left: 700px;
+    border-radius: 20px;
+}
