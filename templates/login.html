@@ -1,0 +1,18 @@
+{% extends "base.html"%}
+
+{% block title %} Login - Page {% endblock %}
+
+{% block content %}
+<h2>Welcome to Login Page.</h2>
+<form action="/login" method="POST">
+    <label for="username" >Username: </label>
+    <input type="text" name="username" required placeholder="Enter your username"><br>
+
+    <label for="password" id="password">Password: </label>
+    <input type="password" name="password" required placeholder="Enter your password">
+
+    <button type="submit" class="btn">Submit</button>
+
+</form>
+
+{% endblock %}

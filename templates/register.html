@@ -1,0 +1,18 @@
+{% extends "base.html"%}
+
+{% block title %} Register - Page {% endblock %}
+
+{% block content %}
+<h2>Welcome to Register Page.</h2>
+<form action="/register" method="POST">
+    <label for="username" id="username">Username: </label>
+    <input type="text" name="username" required placeholder="Enter your username"><br>
+
+    <label for="password" id="password">Password: </label>
+    <input type="password" name="password" required placeholder="Enter your password">
+
+    <button type="submit" class="btn">Submit</button>
+
+</form>
+
+{% endblock %}
